@@ -202,5 +202,19 @@ namespace SistemaDeInventario2026
         {
             this.Close();
         }
+
+        private void BTNReporte_Click(object sender, EventArgs e)
+        {
+            xreport reporte = new xreport();
+            reporte.titulo = "Reporte de Categorias";
+            reporte.descripcion = "Listado de Categorias registradas en el sistema Local De Dieter";
+            reporte.hoja = false;
+            reporte.orientacion = true;
+            reporte.letra = 12;
+            int col = 3;
+            float[] anchoColumnas = { 15, 15, 15 };
+            List<string> titulosColumnas = new List<string>() { "Código", "Estado", "Nombre" };
+            reporte.GenerarReporte(col, anchoColumnas, titulosColumnas, lista_categorias);
+        }
     }
 }

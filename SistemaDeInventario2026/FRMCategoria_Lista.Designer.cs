@@ -45,6 +45,7 @@
             this.BTNFiltrar = new DevComponents.DotNetBar.ButtonX();
             this.TXTFiltrar = new DevComponents.DotNetBar.Controls.TextBoxX();
             this.IINFilas = new DevComponents.Editors.IntegerInput();
+            this.BTNReporte = new System.Windows.Forms.Button();
             this.CMSMenu.SuspendLayout();
             this.PPrincipal.SuspendLayout();
             this.PCategoria_Acciones.SuspendLayout();
@@ -96,6 +97,7 @@
             // PCategoria_Acciones
             // 
             this.PCategoria_Acciones.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.PCategoria_Acciones.Controls.Add(this.BTNReporte);
             this.PCategoria_Acciones.Controls.Add(this.BTNLimpiar);
             this.PCategoria_Acciones.Controls.Add(this.BTNBuscar);
             this.PCategoria_Acciones.Controls.Add(this.DTGLista);
@@ -114,7 +116,7 @@
             this.BTNLimpiar.FlatAppearance.BorderSize = 0;
             this.BTNLimpiar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
             this.BTNLimpiar.ForeColor = System.Drawing.Color.Black;
-            this.BTNLimpiar.Location = new System.Drawing.Point(586, 106);
+            this.BTNLimpiar.Location = new System.Drawing.Point(500, 116);
             this.BTNLimpiar.Name = "BTNLimpiar";
             this.BTNLimpiar.Size = new System.Drawing.Size(142, 29);
             this.BTNLimpiar.TabIndex = 128;
@@ -129,7 +131,7 @@
             this.BTNBuscar.FlatAppearance.BorderSize = 0;
             this.BTNBuscar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
             this.BTNBuscar.ForeColor = System.Drawing.Color.White;
-            this.BTNBuscar.Location = new System.Drawing.Point(431, 106);
+            this.BTNBuscar.Location = new System.Drawing.Point(345, 116);
             this.BTNBuscar.Name = "BTNBuscar";
             this.BTNBuscar.Size = new System.Drawing.Size(152, 29);
             this.BTNBuscar.TabIndex = 127;
@@ -207,7 +209,7 @@
             this.BTNFiltrar.ColorTable = DevComponents.DotNetBar.eButtonColor.OrangeWithBackground;
             this.BTNFiltrar.Image = global::SistemaDeInventario2026.Properties.Resources.ic_buscar;
             this.BTNFiltrar.ImageFixedSize = new System.Drawing.Size(20, 20);
-            this.BTNFiltrar.Location = new System.Drawing.Point(392, 106);
+            this.BTNFiltrar.Location = new System.Drawing.Point(306, 116);
             this.BTNFiltrar.Name = "BTNFiltrar";
             this.BTNFiltrar.Size = new System.Drawing.Size(27, 26);
             this.BTNFiltrar.Style = DevComponents.DotNetBar.eDotNetBarStyle.StyleManagerControlled;
@@ -225,7 +227,7 @@
             this.TXTFiltrar.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.TXTFiltrar.DisabledBackColor = System.Drawing.Color.White;
             this.TXTFiltrar.ForeColor = System.Drawing.Color.Black;
-            this.TXTFiltrar.Location = new System.Drawing.Point(190, 106);
+            this.TXTFiltrar.Location = new System.Drawing.Point(104, 116);
             this.TXTFiltrar.Name = "TXTFiltrar";
             this.TXTFiltrar.PreventEnterBeep = true;
             this.TXTFiltrar.Size = new System.Drawing.Size(196, 23);
@@ -242,7 +244,7 @@
             this.IINFilas.BackgroundStyle.CornerType = DevComponents.DotNetBar.eCornerType.Square;
             this.IINFilas.ButtonFreeText.Shortcut = DevComponents.DotNetBar.eShortcut.F2;
             this.IINFilas.Increment = 10;
-            this.IINFilas.Location = new System.Drawing.Point(103, 106);
+            this.IINFilas.Location = new System.Drawing.Point(17, 116);
             this.IINFilas.MaxValue = 1000;
             this.IINFilas.MinValue = 0;
             this.IINFilas.Name = "IINFilas";
@@ -250,6 +252,20 @@
             this.IINFilas.Size = new System.Drawing.Size(80, 23);
             this.IINFilas.TabIndex = 48;
             this.IINFilas.Value = 50;
+            // 
+            // BTNReporte
+            // 
+            this.BTNReporte.BackColor = System.Drawing.Color.White;
+            this.BTNReporte.FlatAppearance.BorderSize = 0;
+            this.BTNReporte.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
+            this.BTNReporte.ForeColor = System.Drawing.Color.Black;
+            this.BTNReporte.Location = new System.Drawing.Point(648, 116);
+            this.BTNReporte.Name = "BTNReporte";
+            this.BTNReporte.Size = new System.Drawing.Size(158, 29);
+            this.BTNReporte.TabIndex = 144;
+            this.BTNReporte.Text = "Reporte";
+            this.BTNReporte.UseVisualStyleBackColor = false;
+            this.BTNReporte.Click += new System.EventHandler(this.BTNReporte_Click);
             // 
             // FRMCategoria_Lista
             // 
@@ -290,5 +306,6 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
         private System.Windows.Forms.Button BTNLimpiar;
         private System.Windows.Forms.Button BTNBuscar;
+        private System.Windows.Forms.Button BTNReporte;
     }
 }
