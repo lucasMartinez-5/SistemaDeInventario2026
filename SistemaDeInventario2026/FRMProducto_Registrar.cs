@@ -182,7 +182,7 @@ namespace SistemaDeInventario2026
         {
             producto.papdcodpro = this.codProMod;
             producto.ObtenerDatos();
-            SWBEstadoStock.Value = producto.capdestpro;
+            //SWBEstadoStock.Value = producto.capdestpro;
             CMBProductoNombre.Text = producto.capdnompro;
             CMBMarca.Text = producto.capdmarpro;
             CMBColor.Text = producto.capdcolpro;
@@ -205,6 +205,7 @@ namespace SistemaDeInventario2026
             NUDStockActual.Text = producto.capdstopro.ToString();
             NUDPrecioMinVenta.Text = producto.capdpremin.ToString();
             NUDPrecioVenta.Text = producto.capdpreven.ToString();
+            SWBEstadoStock.Value = producto.capdestpro;
             //CMBCategoria.SelectedItem = producto.cacpnomcat;
             CMBCategoria.SelectedValue = producto.fapdcodcat;
             TXTProductoDescripcion.Text = producto.capddespro;

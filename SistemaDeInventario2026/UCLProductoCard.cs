@@ -25,12 +25,14 @@ namespace SistemaDeInventario2026
         string color,
         string precio,
         string stock,
+        string estado,
         Image imagen)
         {
             LBLNombre.Text = nombre;
             LBLTallaColor.Text = "Talla: " + talla + ", Color: " + color;
             LBLPrecio.Text = precio;
             LBLStock.Text = "Stock: " + stock;
+            LBLEstado.Text = estado == "True" ? "Habilitado" : "Inhabilitado";
 
             PCBImagen.Image = imagen;
             PCBImagen.SizeMode = PictureBoxSizeMode.Zoom;

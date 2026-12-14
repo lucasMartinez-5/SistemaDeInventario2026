@@ -34,7 +34,8 @@ namespace SistemaDeInventario2026
             DTGLista.Rows.Clear();
             lista_clientes.Clear();
 
-            String soloCliente = "caclestcli=true";
+            //String soloCliente = "caclestcli=true";
+            String soloCliente = "1 = 1";
 
             lista_clientes = lcliente.Lista(
                         soloCliente +
@@ -102,6 +103,12 @@ namespace SistemaDeInventario2026
                 cliente.paclcodcli = DTGLista[0, DTGLista.SelectedRows[0].Index].Value?.ToString();
                 if (cliente.ObtenerDatos())
                 {
+                    if (!cliente.caclestcli)
+                    {
+                        MessageBox.Show("El cliente '" + cliente.caclsoccli + "' está inhabilitado. Elija otro cliente que se encuentre habilitado.",
+                                        "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        return;
+                    }
                     seleccionadoOk = true;
                     this.Close();
                 }

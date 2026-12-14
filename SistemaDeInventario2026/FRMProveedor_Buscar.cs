@@ -36,7 +36,9 @@ namespace SistemaDeInventario2026
             DTGLista.Rows.Clear();
             lista_proveedores.Clear();
 
-            String soloProveedor = "caprestpro=true";
+            //String soloProveedor = "caprestpro=true";
+            String soloProveedor = "1 = 1";
+            
 
             lista_proveedores = lproveedor.Lista(
                         soloProveedor +
@@ -104,6 +106,12 @@ namespace SistemaDeInventario2026
                 proveedor.paprcodpro = DTGLista[0, DTGLista.SelectedRows[0].Index].Value?.ToString();
                 if (proveedor.ObtenerDatos())
                 {
+                    if (!proveedor.caprestpro)
+                    {
+                        MessageBox.Show("El proveedor '" + proveedor.caprsocpro + "' está inhabilitado. Elija otro proveedor que se encuentre habilitado.",
+                                        "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        return;
+                    }
                     seleccionadoOk = true;
                     this.Close();
                 }

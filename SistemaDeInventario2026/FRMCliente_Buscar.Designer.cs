@@ -153,7 +153,6 @@
             // 
             this.BTNAceptar.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
             this.BTNAceptar.ColorTable = DevComponents.DotNetBar.eButtonColor.OrangeWithBackground;
-            this.BTNAceptar.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.BTNAceptar.Image = global::SistemaDeInventario2026.Properties.Resources.ic_ok;
             this.BTNAceptar.ImageFixedSize = new System.Drawing.Size(15, 15);
             this.BTNAceptar.Location = new System.Drawing.Point(481, 50);

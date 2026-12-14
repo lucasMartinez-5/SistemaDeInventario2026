@@ -95,6 +95,7 @@ namespace SistemaDeInventario2026
 
             if (ban)
             {
+                EventHandlerStatus = DPFP.Gui.EventHandlerStatus.Success;   // check verde
                 MessageBox.Show("Bienvenido " + lusuario.capsnomper +
                                           " " + lusuario.capsapepat +
                                           " " + lusuario.capsapemat, "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -103,6 +104,7 @@ namespace SistemaDeInventario2026
                 persona.papscodper = lusuario.papscodper;
                 persona.ObtenerDatos();
                 loginExitoso = true;
+                
                 //this.Close();
                 //SesionActual.CodigoUsuario = usuario.pauscodusu;
                 //SesionActual.NombreUsuario = usuario.causnomlog;
@@ -116,6 +118,7 @@ namespace SistemaDeInventario2026
             }
             else
             {
+                EventHandlerStatus = DPFP.Gui.EventHandlerStatus.Failure;   // X
                 MessageBox.Show("Huella no identificada.", "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }

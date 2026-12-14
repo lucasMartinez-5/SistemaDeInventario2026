@@ -29,12 +29,6 @@
         private void InitializeComponent()
         {
             this.DTGLista = new System.Windows.Forms.DataGridView();
-            this.EPNFiltrar = new DevComponents.DotNetBar.ExpandablePanel();
-            this.BTNAceptar = new DevComponents.DotNetBar.ButtonX();
-            this.BTNAgregarProducto = new DevComponents.DotNetBar.ButtonX();
-            this.BTNFiltrar = new DevComponents.DotNetBar.ButtonX();
-            this.TXTFiltrar = new DevComponents.DotNetBar.Controls.TextBoxX();
-            this.IINFilas = new DevComponents.Editors.IntegerInput();
             this.Column1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column2 = new System.Windows.Forms.DataGridViewCheckBoxColumn();
             this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -51,6 +45,12 @@
             this.Column14 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column15 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column16 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.EPNFiltrar = new DevComponents.DotNetBar.ExpandablePanel();
+            this.BTNAceptar = new DevComponents.DotNetBar.ButtonX();
+            this.BTNAgregarProducto = new DevComponents.DotNetBar.ButtonX();
+            this.BTNFiltrar = new DevComponents.DotNetBar.ButtonX();
+            this.TXTFiltrar = new DevComponents.DotNetBar.Controls.TextBoxX();
+            this.IINFilas = new DevComponents.Editors.IntegerInput();
             ((System.ComponentModel.ISupportInitialize)(this.DTGLista)).BeginInit();
             this.EPNFiltrar.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.IINFilas)).BeginInit();
@@ -89,124 +89,11 @@
             this.DTGLista.MultiSelect = false;
             this.DTGLista.Name = "DTGLista";
             this.DTGLista.ReadOnly = true;
+            this.DTGLista.RowHeadersVisible = false;
             this.DTGLista.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.DTGLista.Size = new System.Drawing.Size(1380, 464);
             this.DTGLista.TabIndex = 27;
             this.DTGLista.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DTGLista_CellDoubleClick);
-            // 
-            // EPNFiltrar
-            // 
-            this.EPNFiltrar.CanvasColor = System.Drawing.SystemColors.Control;
-            this.EPNFiltrar.ColorSchemeStyle = DevComponents.DotNetBar.eDotNetBarStyle.StyleManagerControlled;
-            this.EPNFiltrar.Controls.Add(this.BTNAceptar);
-            this.EPNFiltrar.Controls.Add(this.BTNAgregarProducto);
-            this.EPNFiltrar.Controls.Add(this.BTNFiltrar);
-            this.EPNFiltrar.Controls.Add(this.TXTFiltrar);
-            this.EPNFiltrar.Controls.Add(this.IINFilas);
-            this.EPNFiltrar.DisabledBackColor = System.Drawing.Color.Empty;
-            this.EPNFiltrar.Dock = System.Windows.Forms.DockStyle.Top;
-            this.EPNFiltrar.HideControlsWhenCollapsed = true;
-            this.EPNFiltrar.Location = new System.Drawing.Point(0, 0);
-            this.EPNFiltrar.Margin = new System.Windows.Forms.Padding(4);
-            this.EPNFiltrar.Name = "EPNFiltrar";
-            this.EPNFiltrar.Size = new System.Drawing.Size(1380, 90);
-            this.EPNFiltrar.Style.Alignment = System.Drawing.StringAlignment.Center;
-            this.EPNFiltrar.Style.BackColor1.ColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBackground;
-            this.EPNFiltrar.Style.Border = DevComponents.DotNetBar.eBorderType.SingleLine;
-            this.EPNFiltrar.Style.ForeColor.ColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemText;
-            this.EPNFiltrar.Style.GradientAngle = 90;
-            this.EPNFiltrar.TabIndex = 26;
-            this.EPNFiltrar.TitleHeight = 32;
-            this.EPNFiltrar.TitleStyle.Alignment = System.Drawing.StringAlignment.Center;
-            this.EPNFiltrar.TitleStyle.BackColor1.ColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBackground;
-            this.EPNFiltrar.TitleStyle.Border = DevComponents.DotNetBar.eBorderType.RaisedInner;
-            this.EPNFiltrar.TitleStyle.BorderColor.ColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBorder;
-            this.EPNFiltrar.TitleStyle.ForeColor.ColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelText;
-            this.EPNFiltrar.TitleStyle.GradientAngle = 90;
-            this.EPNFiltrar.TitleText = "Filtrar";
-            // 
-            // BTNAceptar
-            // 
-            this.BTNAceptar.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
-            this.BTNAceptar.ColorTable = DevComponents.DotNetBar.eButtonColor.OrangeWithBackground;
-            this.BTNAceptar.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.BTNAceptar.Image = global::SistemaDeInventario2026.Properties.Resources.ic_ok;
-            this.BTNAceptar.ImageFixedSize = new System.Drawing.Size(15, 15);
-            this.BTNAceptar.Location = new System.Drawing.Point(481, 50);
-            this.BTNAceptar.Margin = new System.Windows.Forms.Padding(4);
-            this.BTNAceptar.Name = "BTNAceptar";
-            this.BTNAceptar.Size = new System.Drawing.Size(36, 32);
-            this.BTNAceptar.Style = DevComponents.DotNetBar.eDotNetBarStyle.StyleManagerControlled;
-            this.BTNAceptar.TabIndex = 17;
-            this.BTNAceptar.Click += new System.EventHandler(this.BTNAceptar_Click);
-            // 
-            // BTNAgregarProducto
-            // 
-            this.BTNAgregarProducto.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
-            this.BTNAgregarProducto.ColorTable = DevComponents.DotNetBar.eButtonColor.OrangeWithBackground;
-            this.BTNAgregarProducto.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.BTNAgregarProducto.Image = global::SistemaDeInventario2026.Properties.Resources.agregar;
-            this.BTNAgregarProducto.ImageFixedSize = new System.Drawing.Size(15, 15);
-            this.BTNAgregarProducto.Location = new System.Drawing.Point(437, 50);
-            this.BTNAgregarProducto.Margin = new System.Windows.Forms.Padding(4);
-            this.BTNAgregarProducto.Name = "BTNAgregarProducto";
-            this.BTNAgregarProducto.Size = new System.Drawing.Size(36, 32);
-            this.BTNAgregarProducto.Style = DevComponents.DotNetBar.eDotNetBarStyle.StyleManagerControlled;
-            this.BTNAgregarProducto.TabIndex = 16;
-            this.BTNAgregarProducto.Click += new System.EventHandler(this.BTNAgregarProducto_Click);
-            // 
-            // BTNFiltrar
-            // 
-            this.BTNFiltrar.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
-            this.BTNFiltrar.ColorTable = DevComponents.DotNetBar.eButtonColor.OrangeWithBackground;
-            this.BTNFiltrar.Image = global::SistemaDeInventario2026.Properties.Resources.ic_buscar;
-            this.BTNFiltrar.ImageFixedSize = new System.Drawing.Size(20, 20);
-            this.BTNFiltrar.Location = new System.Drawing.Point(393, 50);
-            this.BTNFiltrar.Margin = new System.Windows.Forms.Padding(4);
-            this.BTNFiltrar.Name = "BTNFiltrar";
-            this.BTNFiltrar.Size = new System.Drawing.Size(36, 32);
-            this.BTNFiltrar.Style = DevComponents.DotNetBar.eDotNetBarStyle.StyleManagerControlled;
-            this.BTNFiltrar.TabIndex = 6;
-            this.BTNFiltrar.Click += new System.EventHandler(this.BTNFiltrar_Click);
-            // 
-            // TXTFiltrar
-            // 
-            this.TXTFiltrar.BackColor = System.Drawing.Color.White;
-            // 
-            // 
-            // 
-            this.TXTFiltrar.Border.Class = "TextBoxBorder";
-            this.TXTFiltrar.Border.CornerType = DevComponents.DotNetBar.eCornerType.Square;
-            this.TXTFiltrar.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.TXTFiltrar.DisabledBackColor = System.Drawing.Color.White;
-            this.TXTFiltrar.ForeColor = System.Drawing.Color.Black;
-            this.TXTFiltrar.Location = new System.Drawing.Point(124, 50);
-            this.TXTFiltrar.Margin = new System.Windows.Forms.Padding(4);
-            this.TXTFiltrar.Name = "TXTFiltrar";
-            this.TXTFiltrar.PreventEnterBeep = true;
-            this.TXTFiltrar.Size = new System.Drawing.Size(261, 23);
-            this.TXTFiltrar.TabIndex = 5;
-            this.TXTFiltrar.WatermarkText = "Datos a buscar...";
-            this.TXTFiltrar.Enter += new System.EventHandler(this.TXTFiltrar_Enter);
-            // 
-            // IINFilas
-            // 
-            // 
-            // 
-            // 
-            this.IINFilas.BackgroundStyle.Class = "DateTimeInputBackground";
-            this.IINFilas.BackgroundStyle.CornerType = DevComponents.DotNetBar.eCornerType.Square;
-            this.IINFilas.ButtonFreeText.Shortcut = DevComponents.DotNetBar.eShortcut.F2;
-            this.IINFilas.Increment = 10;
-            this.IINFilas.Location = new System.Drawing.Point(8, 50);
-            this.IINFilas.Margin = new System.Windows.Forms.Padding(4);
-            this.IINFilas.MaxValue = 1000;
-            this.IINFilas.MinValue = 0;
-            this.IINFilas.Name = "IINFilas";
-            this.IINFilas.ShowUpDown = true;
-            this.IINFilas.Size = new System.Drawing.Size(107, 23);
-            this.IINFilas.TabIndex = 4;
-            this.IINFilas.Value = 50;
             // 
             // Column1
             // 
@@ -309,6 +196,119 @@
             this.Column16.HeaderText = "Descripcion";
             this.Column16.Name = "Column16";
             this.Column16.ReadOnly = true;
+            // 
+            // EPNFiltrar
+            // 
+            this.EPNFiltrar.CanvasColor = System.Drawing.SystemColors.Control;
+            this.EPNFiltrar.ColorSchemeStyle = DevComponents.DotNetBar.eDotNetBarStyle.StyleManagerControlled;
+            this.EPNFiltrar.Controls.Add(this.BTNAceptar);
+            this.EPNFiltrar.Controls.Add(this.BTNAgregarProducto);
+            this.EPNFiltrar.Controls.Add(this.BTNFiltrar);
+            this.EPNFiltrar.Controls.Add(this.TXTFiltrar);
+            this.EPNFiltrar.Controls.Add(this.IINFilas);
+            this.EPNFiltrar.DisabledBackColor = System.Drawing.Color.Empty;
+            this.EPNFiltrar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.EPNFiltrar.HideControlsWhenCollapsed = true;
+            this.EPNFiltrar.Location = new System.Drawing.Point(0, 0);
+            this.EPNFiltrar.Margin = new System.Windows.Forms.Padding(4);
+            this.EPNFiltrar.Name = "EPNFiltrar";
+            this.EPNFiltrar.Size = new System.Drawing.Size(1380, 90);
+            this.EPNFiltrar.Style.Alignment = System.Drawing.StringAlignment.Center;
+            this.EPNFiltrar.Style.BackColor1.ColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBackground;
+            this.EPNFiltrar.Style.Border = DevComponents.DotNetBar.eBorderType.SingleLine;
+            this.EPNFiltrar.Style.ForeColor.ColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemText;
+            this.EPNFiltrar.Style.GradientAngle = 90;
+            this.EPNFiltrar.TabIndex = 26;
+            this.EPNFiltrar.TitleHeight = 32;
+            this.EPNFiltrar.TitleStyle.Alignment = System.Drawing.StringAlignment.Center;
+            this.EPNFiltrar.TitleStyle.BackColor1.ColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBackground;
+            this.EPNFiltrar.TitleStyle.Border = DevComponents.DotNetBar.eBorderType.RaisedInner;
+            this.EPNFiltrar.TitleStyle.BorderColor.ColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBorder;
+            this.EPNFiltrar.TitleStyle.ForeColor.ColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelText;
+            this.EPNFiltrar.TitleStyle.GradientAngle = 90;
+            this.EPNFiltrar.TitleText = "Filtrar";
+            // 
+            // BTNAceptar
+            // 
+            this.BTNAceptar.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
+            this.BTNAceptar.ColorTable = DevComponents.DotNetBar.eButtonColor.OrangeWithBackground;
+            this.BTNAceptar.Image = global::SistemaDeInventario2026.Properties.Resources.ic_ok;
+            this.BTNAceptar.ImageFixedSize = new System.Drawing.Size(15, 15);
+            this.BTNAceptar.Location = new System.Drawing.Point(481, 50);
+            this.BTNAceptar.Margin = new System.Windows.Forms.Padding(4);
+            this.BTNAceptar.Name = "BTNAceptar";
+            this.BTNAceptar.Size = new System.Drawing.Size(36, 32);
+            this.BTNAceptar.Style = DevComponents.DotNetBar.eDotNetBarStyle.StyleManagerControlled;
+            this.BTNAceptar.TabIndex = 17;
+            this.BTNAceptar.Click += new System.EventHandler(this.BTNAceptar_Click);
+            // 
+            // BTNAgregarProducto
+            // 
+            this.BTNAgregarProducto.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
+            this.BTNAgregarProducto.ColorTable = DevComponents.DotNetBar.eButtonColor.OrangeWithBackground;
+            this.BTNAgregarProducto.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.BTNAgregarProducto.Image = global::SistemaDeInventario2026.Properties.Resources.agregar;
+            this.BTNAgregarProducto.ImageFixedSize = new System.Drawing.Size(15, 15);
+            this.BTNAgregarProducto.Location = new System.Drawing.Point(437, 50);
+            this.BTNAgregarProducto.Margin = new System.Windows.Forms.Padding(4);
+            this.BTNAgregarProducto.Name = "BTNAgregarProducto";
+            this.BTNAgregarProducto.Size = new System.Drawing.Size(36, 32);
+            this.BTNAgregarProducto.Style = DevComponents.DotNetBar.eDotNetBarStyle.StyleManagerControlled;
+            this.BTNAgregarProducto.TabIndex = 16;
+            this.BTNAgregarProducto.Click += new System.EventHandler(this.BTNAgregarProducto_Click);
+            // 
+            // BTNFiltrar
+            // 
+            this.BTNFiltrar.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
+            this.BTNFiltrar.ColorTable = DevComponents.DotNetBar.eButtonColor.OrangeWithBackground;
+            this.BTNFiltrar.Image = global::SistemaDeInventario2026.Properties.Resources.ic_buscar;
+            this.BTNFiltrar.ImageFixedSize = new System.Drawing.Size(20, 20);
+            this.BTNFiltrar.Location = new System.Drawing.Point(393, 50);
+            this.BTNFiltrar.Margin = new System.Windows.Forms.Padding(4);
+            this.BTNFiltrar.Name = "BTNFiltrar";
+            this.BTNFiltrar.Size = new System.Drawing.Size(36, 32);
+            this.BTNFiltrar.Style = DevComponents.DotNetBar.eDotNetBarStyle.StyleManagerControlled;
+            this.BTNFiltrar.TabIndex = 6;
+            this.BTNFiltrar.Click += new System.EventHandler(this.BTNFiltrar_Click);
+            // 
+            // TXTFiltrar
+            // 
+            this.TXTFiltrar.BackColor = System.Drawing.Color.White;
+            // 
+            // 
+            // 
+            this.TXTFiltrar.Border.Class = "TextBoxBorder";
+            this.TXTFiltrar.Border.CornerType = DevComponents.DotNetBar.eCornerType.Square;
+            this.TXTFiltrar.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
+            this.TXTFiltrar.DisabledBackColor = System.Drawing.Color.White;
+            this.TXTFiltrar.ForeColor = System.Drawing.Color.Black;
+            this.TXTFiltrar.Location = new System.Drawing.Point(124, 50);
+            this.TXTFiltrar.Margin = new System.Windows.Forms.Padding(4);
+            this.TXTFiltrar.Name = "TXTFiltrar";
+            this.TXTFiltrar.PreventEnterBeep = true;
+            this.TXTFiltrar.Size = new System.Drawing.Size(261, 23);
+            this.TXTFiltrar.TabIndex = 5;
+            this.TXTFiltrar.WatermarkText = "Datos a buscar...";
+            this.TXTFiltrar.Enter += new System.EventHandler(this.TXTFiltrar_Enter);
+            // 
+            // IINFilas
+            // 
+            // 
+            // 
+            // 
+            this.IINFilas.BackgroundStyle.Class = "DateTimeInputBackground";
+            this.IINFilas.BackgroundStyle.CornerType = DevComponents.DotNetBar.eCornerType.Square;
+            this.IINFilas.ButtonFreeText.Shortcut = DevComponents.DotNetBar.eShortcut.F2;
+            this.IINFilas.Increment = 10;
+            this.IINFilas.Location = new System.Drawing.Point(8, 50);
+            this.IINFilas.Margin = new System.Windows.Forms.Padding(4);
+            this.IINFilas.MaxValue = 1000;
+            this.IINFilas.MinValue = 0;
+            this.IINFilas.Name = "IINFilas";
+            this.IINFilas.ShowUpDown = true;
+            this.IINFilas.Size = new System.Drawing.Size(107, 23);
+            this.IINFilas.TabIndex = 4;
+            this.IINFilas.Value = 50;
             // 
             // FRMProducto_Buscar
             // 

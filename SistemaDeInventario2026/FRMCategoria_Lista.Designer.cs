@@ -35,6 +35,7 @@
             this.habilitarToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.PPrincipal = new System.Windows.Forms.Panel();
             this.PCategoria_Acciones = new System.Windows.Forms.Panel();
+            this.BTNReporte = new System.Windows.Forms.Button();
             this.BTNLimpiar = new System.Windows.Forms.Button();
             this.BTNBuscar = new System.Windows.Forms.Button();
             this.DTGLista = new System.Windows.Forms.DataGridView();
@@ -45,7 +46,6 @@
             this.BTNFiltrar = new DevComponents.DotNetBar.ButtonX();
             this.TXTFiltrar = new DevComponents.DotNetBar.Controls.TextBoxX();
             this.IINFilas = new DevComponents.Editors.IntegerInput();
-            this.BTNReporte = new System.Windows.Forms.Button();
             this.CMSMenu.SuspendLayout();
             this.PPrincipal.SuspendLayout();
             this.PCategoria_Acciones.SuspendLayout();
@@ -109,6 +109,20 @@
             this.PCategoria_Acciones.Name = "PCategoria_Acciones";
             this.PCategoria_Acciones.Size = new System.Drawing.Size(826, 554);
             this.PCategoria_Acciones.TabIndex = 0;
+            // 
+            // BTNReporte
+            // 
+            this.BTNReporte.BackColor = System.Drawing.Color.White;
+            this.BTNReporte.FlatAppearance.BorderSize = 0;
+            this.BTNReporte.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
+            this.BTNReporte.ForeColor = System.Drawing.Color.Black;
+            this.BTNReporte.Location = new System.Drawing.Point(648, 116);
+            this.BTNReporte.Name = "BTNReporte";
+            this.BTNReporte.Size = new System.Drawing.Size(158, 29);
+            this.BTNReporte.TabIndex = 144;
+            this.BTNReporte.Text = "Reporte";
+            this.BTNReporte.UseVisualStyleBackColor = false;
+            this.BTNReporte.Click += new System.EventHandler(this.BTNReporte_Click);
             // 
             // BTNLimpiar
             // 
@@ -252,20 +266,6 @@
             this.IINFilas.Size = new System.Drawing.Size(80, 23);
             this.IINFilas.TabIndex = 48;
             this.IINFilas.Value = 50;
-            // 
-            // BTNReporte
-            // 
-            this.BTNReporte.BackColor = System.Drawing.Color.White;
-            this.BTNReporte.FlatAppearance.BorderSize = 0;
-            this.BTNReporte.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
-            this.BTNReporte.ForeColor = System.Drawing.Color.Black;
-            this.BTNReporte.Location = new System.Drawing.Point(648, 116);
-            this.BTNReporte.Name = "BTNReporte";
-            this.BTNReporte.Size = new System.Drawing.Size(158, 29);
-            this.BTNReporte.TabIndex = 144;
-            this.BTNReporte.Text = "Reporte";
-            this.BTNReporte.UseVisualStyleBackColor = false;
-            this.BTNReporte.Click += new System.EventHandler(this.BTNReporte_Click);
             // 
             // FRMCategoria_Lista
             // 

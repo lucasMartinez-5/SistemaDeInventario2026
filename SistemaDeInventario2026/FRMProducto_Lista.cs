@@ -54,6 +54,7 @@ namespace SistemaDeInventario2026
                     p.capdcolpro,
                     "Bs. " + p.capdpreven.ToString("N2"),
                     p.capdstopro.ToString(),
+                    p.capdestpro.ToString(),
                     imagen
                 );
 

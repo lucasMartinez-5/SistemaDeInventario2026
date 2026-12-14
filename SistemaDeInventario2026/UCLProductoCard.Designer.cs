@@ -36,6 +36,7 @@
             this.BTNVerUCLProducto = new System.Windows.Forms.Button();
             this.BTNModificarUCLProducto = new System.Windows.Forms.Button();
             this.PCBImagen = new System.Windows.Forms.PictureBox();
+            this.LBLEstado = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.PCBImagen)).BeginInit();
             this.SuspendLayout();
             // 
@@ -46,7 +47,7 @@
             this.LBLStock.Name = "LBLStock";
             this.LBLStock.Size = new System.Drawing.Size(35, 13);
             this.LBLStock.TabIndex = 82;
-            this.LBLStock.Text = "label5";
+            this.LBLStock.Text = "label4";
             // 
             // LBLPrecio
             // 
@@ -107,11 +108,21 @@
             this.PCBImagen.TabStop = false;
             this.PCBImagen.Click += new System.EventHandler(this.PCBImagen_Click);
             // 
+            // LBLEstado
+            // 
+            this.LBLEstado.AutoSize = true;
+            this.LBLEstado.Location = new System.Drawing.Point(3, 250);
+            this.LBLEstado.Name = "LBLEstado";
+            this.LBLEstado.Size = new System.Drawing.Size(35, 13);
+            this.LBLEstado.TabIndex = 86;
+            this.LBLEstado.Text = "label5";
+            // 
             // UCLProductoCard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
+            this.Controls.Add(this.LBLEstado);
             this.Controls.Add(this.BTNVerUCLProducto);
             this.Controls.Add(this.BTNModificarUCLProducto);
             this.Controls.Add(this.LBLStock);
@@ -139,5 +150,6 @@
         private System.Windows.Forms.PictureBox PCBImagen;
         private System.Windows.Forms.Button BTNModificarUCLProducto;
         private System.Windows.Forms.Button BTNVerUCLProducto;
+        private System.Windows.Forms.Label LBLEstado;
     }
 }

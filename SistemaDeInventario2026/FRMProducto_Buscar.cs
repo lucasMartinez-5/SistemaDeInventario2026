@@ -35,9 +35,9 @@ namespace SistemaDeInventario2026
         {
             DTGLista.Rows.Clear();
             lista_productos.Clear();
-
-            String soloProducto = "capdestpro=true";
-
+                        
+            String soloProducto = "1 = 1";
+            
             lista_productos = lproducto.Lista(
                         soloProducto +
                         " and (papdcodpro like '%" + TXTFiltrar.Text + "%' or " +
@@ -116,6 +116,13 @@ namespace SistemaDeInventario2026
                 producto.papdcodpro = DTGLista[0, DTGLista.SelectedRows[0].Index].Value?.ToString();
                 if (producto.ObtenerDatos())
                 {
+                    if (!producto.capdestpro)
+                    {
+                        MessageBox.Show("El producto '" + producto.capdnompro + "' está inhabilitado. Elija otro producto que se encuentre habilitado.",
+                                        "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        return;
+                    }
+
                     seleccionadoOk = true;
                     this.Close();
                 }
